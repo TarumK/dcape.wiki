@@ -54,6 +54,10 @@ ff02::2 ip6-allrouters
 
 ```nameserver 127.0.0.1```
 
+Установить и настроить простой DNS-сервер для локальной сети
+
+[Настроить DNS-сервер для локальной сети](https://habr.com/ru/articles/713156/)
+
 **Вернуть в исходное состояние**
 ```make down
 docker rm -vf $(docker ps -aq)
