@@ -34,6 +34,21 @@ ff02::1 ip6-allnodes
 ff02::2 ip6-allrouters
 45.151.62.96 46217.ip-ptr.tech 4621
 ```
+**На клиенте(Windows машине)**
+
+файл windows/system32/drivers/etc/hosts
+
+```45.151.62.96 46217.ip-ptr.tech
+45.151.62.96 git.46217.ip-ptr.tech
+45.151.62.96 drone.46217.ip-ptr.tech
+45.151.62.96 port.46217.ip-ptr.tech
+45.151.62.96 ns.46217.ip-ptr.tech
+45.151.62.96 cicd.46217.ip-ptr.tech
+192.168.32.47 host.docker.internal
+192.168.32.47 gateway.docker.internal
+# To allow the same kube context to work on the host and the container:
+127.0.0.1 kubernetes.docker.internal
+```
 
 **Вернуть в исходное состояние**
 ```make down
