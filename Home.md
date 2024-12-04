@@ -59,11 +59,20 @@ ff02::2 ip6-allrouters
 [Настроить DNS-сервер для локальной сети](https://habr.com/ru/articles/713156/)
 в файле конфигурации /etc/dnsmasq.conf
 раскомментировать
-```no-resolv
-server=8.8.8.8```
+
+```
+no-resolv
+
+server=8.8.8.8
+
+bind-interfaces
+```
 
 закомментить
-```listen-adress```
+```
+listen-adress
+```
+
 
 **Вернуть в исходное состояние**
 ```make down
