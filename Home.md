@@ -50,6 +50,10 @@ ff02::2 ip6-allrouters
 127.0.0.1 kubernetes.docker.internal
 ```
 
+**/etc/@resolv.conf**
+
+```nameserver 127.0.0.1```
+
 **Вернуть в исходное состояние**
 ```make down
 docker rm -vf $(docker ps -aq)
